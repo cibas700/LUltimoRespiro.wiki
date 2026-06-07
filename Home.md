@@ -9,14 +9,14 @@ Il giocatore controlla un personaggio che può esplorare la mappa, combattere ne
 
 ## Indice
 
-- Descrizione del gioco
-- Architettura del progetto
-- Responsabilità delle classi
-- Interfacce e Astrazioni
-- Principi SOLID
-- Persistenza dei Dati
-- Interfaccia Grafica
-- Estendibilità
-- Problemi incontrati e soluzioni
-- Uso dell'AI 
-- Miglioramenti futuri
+- [Descrizione del gioco](Descrizione-del-gioco)
+- [Architettura del progetto](Architettura-del-progetto)
+- [Responsabilità delle classi](Responsabilità-delle-classi)
+- [Interfacce e astrazioni](Interfacce-e-astrazioni)
+- [Principi SOLID](Principi-SOLID)
+- [Persistenza dei dati](Persistenza-dei-dati)
+- [Interfaccia grafica](Interfaccia-grafica)
+- [Estendibilità](Estendibilita)
+- [Problemi incontrati e soluzioni](Problemi-incontrati-e-soluzioni)
+- [Uso dell'AI](Uso-dell-AI)
+- [Miglioramenti futuri](Miglioramenti-futuri)

@@ -16,7 +16,6 @@ Il giocatore controlla un personaggio che può esplorare la mappa, combattere ne
 - [Principi SOLID](Principi-SOLID)
 - [Persistenza dei dati](Persistenza-dei-dati)
 - [Interfaccia grafica](Interfaccia-grafica)
-- [Estendibilità](Estendibilita)
 - [Problemi incontrati e soluzioni](Problemi-incontrati-e-soluzioni)
 - [Uso dell'AI](Uso-dell-AI)
 - [Miglioramenti futuri](Miglioramenti-futuri)

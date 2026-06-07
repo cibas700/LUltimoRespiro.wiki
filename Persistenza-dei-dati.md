@@ -18,3 +18,10 @@ Questa libreria permette di convertire facilmente gli oggetti Java in formato JS
 
 Nel progetto la classe che si occupa della persistenza dei dati è la classe `GsonSalvataggioPartita`
 
+Le informazioni vengono memorizzate all'interno del file `salvataggio-partita.json`. Questo file contiene tutti i dati necessari per ricostruire lo stato della partita.
+
+L'uso della libreria GSON ha permesso di ottenere:
+* semplicità di implementazione
+* file facilmente leggibili
+* facilità di manutenzione
+* possibilità di estendere facilmente i dati salvati in futuro

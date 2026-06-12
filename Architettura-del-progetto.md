@@ -6,8 +6,8 @@ Il progetto è organizzato cercando di separare la logica del gioco dalla parte 
 
 La struttura principale è divisa in macro-aree:
 
-* `model`, che contiene le classi legate alla logica del gioco e al funzionamento interno.
-* `Grafica`, che contiene le classi legate all'interfaccia JavaFX e alla visualizzazione.
+* `modello`, che contiene le classi legate alla logica del gioco e al funzionamento interno.
+* `grafica`, che contiene le classi legate all'interfaccia JavaFX e alla visualizzazione.
 
 Seguendo questa scelta progettuale il codice risulta più ordinato e più semplice da modificare, poiché la parte grafica non contiene direttamente la logica del gioco ma si appoggia alla logica già scritta precedentemente.
 
@@ -18,9 +18,9 @@ Il package principale del progetto è il seguente: it.unicam.cs.mpgc.rpg130684
 
 All'interno sono presenti le classi di avvio e alcune classi di creazione iniziale.
 
-# Package MODEL
+# Package MODELLO
 
-Il package model continue tutta la parte logica del gioco ed è organizzato in sottocartelle contenenti tutte le info della logica del programma.
+Il package modello continue tutta la parte logica del gioco ed è organizzato in sottocartelle contenenti tutte le info della logica del programma.
 Al loro interno poi c'è anche un'ulteriore distinzione tra:
 * Interfacce
 * Classi

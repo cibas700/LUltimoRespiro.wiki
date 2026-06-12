@@ -8,7 +8,7 @@ Uno dei primi problemi è stato evitare di inserire tutta la logica direttamente
 
 All'inizio era più semplice scrivere tutto nello stesso punto, ma il codice diventava rapidamente difficile da leggere e da modificare.
 
-La soluzione è stata quella di spostare la maggior parte della logica nei package del model e lasciare alle classi grafiche principalmente il compito di mostrare informazioni e gestire gli input dell'utente.
+La soluzione è stata quella di spostare la maggior parte della logica nei package del modello e lasciare alle classi grafiche principalmente il compito di mostrare informazioni e gestire gli input dell'utente.
 
 ## Gestione dello stato della partita
 
